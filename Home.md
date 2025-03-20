@@ -1,6 +1,9 @@
 # FrostRouter
 ![Banner](https://raw.githubusercontent.com/frostaloncode/frostrouter/refs/heads/main/images/banner.png)
 
+# Developers
+* Sinan UYĞUN - Developer 
+
 # Contact
 
 [![GitHub stars](https://img.shields.io/github/stars/frostaloncode/frostrouter?style=social)](https://github.com/frostaloncode/frostrouter)
